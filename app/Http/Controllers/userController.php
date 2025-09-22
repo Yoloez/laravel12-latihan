@@ -3,15 +3,18 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\UserModel;
 
-class CobaControllerResource extends Controller
+class userController extends Controller
 {
     /**
      * Display a listing of the resource.
      */
     public function index()
     {
-        
+            $data = UserModel::all();
+            return view('about', compact('data'));
+    
     }
 
     /**
